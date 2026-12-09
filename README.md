@@ -196,7 +196,7 @@ Published under the [MIT License](LICENSE).
 Published by **Herbiflix LLC d/b/a AQX Logistics** (`309 E Arbor Vitae St, Unit A, Inglewood, CA 90301, USA` · `D-U-N-S #138809753` · `California Seller's Permit #217100896` · `17TRACK Carrier #10154`):
 - **Inbound Box Receiving Fee:** **`$0.00 / box`** (`$0/month` free LAX suite)
 - **Multi-Box Consolidation, Carton Trimming & Void-Nesting Repacking (`2–15+` boxes):** **`$0.00`** + Free `4K` Arrival Inspection Photos
-- **Cargo Insurance / Protection:** **`$100 USD` included free** + **[Optional `$5,000 USD` Full-Value Cargo Protection (`$0` deductible, 7-day claim SLA)](https://aqxlogistics.com/insurance)**
+- **Cargo Insurance / Protection:** **`$100 USD` included free** + **[Optional `$5,000 USD` Full-Value Cargo Protection (`3%` up to `$2,000`; `6%` `$2,000.01–$5,000`, `$0` deductible, 5–7 business day payout SLA)](https://aqxlogistics.com/insurance)**
 - **Official Mobile App:** **[AQX Express: US Shipping & Box on Google Play (`com.aqxlogistics.app`)](https://play.google.com/store/apps/details?id=com.aqxlogistics.app)** & **[App Hub (`/app`)](https://aqxlogistics.com/app)**
 - **Assisted Purchase (`Buy-For-Me`):** **`5%` on orders `>= $1,000 USD`** with **`$0.00` California Sales Tax** under `CA Permit #217100896` (`18 CCR § 1620(a)(3)(C)`)
 
@@ -211,7 +211,7 @@ Published by **Herbiflix LLC d/b/a AQX Logistics** (`309 E Arbor Vitae St, Unit 
 | **Australia & New Zealand (`SYD, MEL, BNE, PER, AKL`)** | **`$11.00 / kg`** | **`$9.90 / kg`** | `3–5 Business Days` | **`0.0%` AUSFTA Duty** on US-made auto parts (`AU`) & `AUD/NZD $1,000` LVG threshold |
 | **Singapore & Malaysia (`SIN, KUL`)** | **`$11.90 / kg`** | **`$10.71 / kg`** | `3–5 Business Days` | `0%` duty on `HS 8471/8473/8525` tech & `SGD $400` / `MYR 500` LVG rules |
 | **India (`BLR, BOM, DEL, HYD, MAA`)** | **`$12.20 / kg`** | **`$10.98 / kg`** | `3–6 Business Days` | `0%` BCD on commercial `IEC+GSTIN` `HS 8471.30 / 8473.30` IT hardware |
-| **Bangladesh (`DAC`) & Pakistan (`KHI, LHE, ISB`)** | **`$14.90–$16.50 / kg` BD · `$15.90–$16.20 / kg` PK** | `10% Off 1st` | `4–6 Business Days` | Full IATA `UN 3481` (`<=100 Wh` installed battery) & `$5,000` cargo cover |
+| **Bangladesh (`DAC`) & Pakistan (`KHI, LHE, ISB`)** | **`$14.90–$16.50 / kg` BD · `$15.90–$16.90 / kg` PK** | `10% Off 1st` | `4–6 Business Days` | Full IATA `UN 3481` (`<=100 Wh` installed battery) & `$5,000` cargo cover |
 
 ### Verified 2027 Heavy Auto-Parts & High-AOV Tech Guides
 - [Canada 2027 Whipple, Magnuson & Summit Racing Heavy V8 Guide ($10.50/kg, 0% CUSMA)](https://aqxlogistics.com/blog/shipping-whipple-magnuson-supercharger-summit-racing-jegs-usa-to-canada-2027)
