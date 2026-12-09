@@ -37,7 +37,7 @@ This repository benchmarks actual negotiated air cargo contract rates, consolida
 
 ## Actual Weight vs. Volumetric (Dimensional) Weight Traps
 
-International air couriers (DHL Express, FedEx, UPS) charge based on the billable weight formula:
+International air couriers (FedEx Express, FedEx, UPS) charge based on the billable weight formula:
 
 $$\text{Billable Weight} = \max\left(\text{Actual Weight}, \frac{\text{Length (cm)} \times \text{Width (cm)} \times \text{Height (cm)}}{5000}\right)$$
 
@@ -83,7 +83,7 @@ Direct air express departures from Los Angeles International (LAX) to Riyadh (RU
 ---
 
 ### 2. Western Europe
-Direct air freight transit from Los Angeles (LAX) to Amsterdam Schiphol (AMS) and Frankfurt (FRA). Under DHL Zone K, base rates average ~$1.09/lb above plateau thresholds.
+Direct air freight transit from Los Angeles (LAX) to Amsterdam Schiphol (AMS) and Frankfurt (FRA). Under FedEx Zone K, base rates average ~$1.09/lb above plateau thresholds.
 
 | Weight Tier | The Netherlands (EUR / USD) | Germany (EUR / USD) | United Kingdom (GBP / USD) |
 | :--- | :--- | :--- | :--- |
@@ -178,7 +178,7 @@ Published under the [MIT License](LICENSE).
 * [أفضل شركات الشحن والتجميع من أمريكا إلى الكويت لعام 2026: كشف حيل الوزن الحجمي والشحن بالوزن الفعلي](https://aqxlogistics.com/blog/best-us-package-forwarding-to-kuwait-guide-2026)
 * [أفضل بديل لخدمة واصل عالمي (البريد السعودي SPL) في 2026: مقارنة السرعة، التجميع، وحساب الوزن](https://aqxlogistics.com/blog/best-spl-wasel-alamie-alternative-saudi-arabia-guide)
 * [بديل ديزرت كارت (Desertcart) ويوباي (Ubuy) في السعودية والإمارات: كيف تتسوق من أمريكا بسعرها الأصلي وتوفر 60%؟](https://aqxlogistics.com/blog/desertcart-ubuy-alternatives-saudi-arabia-uae-guide)
-* [كم سعر الشحن من أمريكا إلى السعودية مع DHL مقارنة مع AQX Logistics؟ دليل الأسعار والوزن الحجمي لعام 2026](https://aqxlogistics.com/blog/dhl-express-rates-usa-to-saudi-arabia-vs-aqx-guide)
+* [كم سعر الشحن من أمريكا إلى السعودية مع FedEx مقارنة مع AQX Logistics؟ دليل الأسعار والوزن الحجمي لعام 2026](https://aqxlogistics.com/blog/FedEx-express-rates-usa-to-saudi-arabia-vs-aqx-guide)
 * [كم يستغرق الشحن من أمريكا إلى السعودية؟ مقارنة خطوط الطيران المباشرة والترانزيت في 2026](https://aqxlogistics.com/blog/how-long-does-shipping-from-usa-to-saudi-arabia-take-guide)
 * [أفضل شركة تجميع وشحن طرود من أمريكا إلى دبي وأبوظبي (الإمارات) لعام 2026: مقارنة الأسعار وضريبة 5%](https://aqxlogistics.com/blog/best-package-forwarding-to-dubai-abu-dhabi-uae-2026-guide)
 * [دليل الشحن الجوي التجاري والطبالي (B2B Air Cargo & LCL) من أمريكا للسعودية والخليج: الأسعار وإجراءات سابر](https://aqxlogistics.com/blog/us-b2b-air-cargo-pallet-lcl-shipping-to-saudi-arabia-guide)
@@ -188,3 +188,35 @@ Published under the [MIT License](LICENSE).
 * [شحن قطع غيار ومعدات ثقيلة من أمريكا للسعودية (Caterpillar, Cummins, Komatsu): الشحن الجوي التجاري السريع B2B](https://aqxlogistics.com/blog/shipping-heavy-equipment-caterpillar-cummins-parts-usa-to-saudi-guide)
 * [عنوان أمريكي معفى من الضرائب (0% Sales Tax): كيف توفر حتى 10% على مشترياتك دون التضحية بسرعة الشحن؟](https://aqxlogistics.com/blog/us-sales-tax-free-locker-address-california-guide)
 * [شحن قطع غيار وتعديل السيارات من أمريكا إلى الإمارات (دبي وأبوظبي) في 2026: روك أوتو، ساميت ريسنج، وسوبرتشارجر](https://aqxlogistics.com/blog/us-to-uae-dubai-car-parts-performance-tuning-shipping-guide)
+
+---
+
+## 2027 Complete 23-Country Consolidated Air-Cargo Rate Card (`LAX 90301` — `$0.00/Box` Inbound & `$0.00` Consolidation)
+
+Published by **Herbiflix LLC d/b/a AQX Logistics** (`309 E Arbor Vitae St, Unit A, Inglewood, CA 90301, USA` · `D-U-N-S #138809753` · `California Seller's Permit #217100896` · `17TRACK Carrier #10154`):
+- **Inbound Box Receiving Fee:** **`$0.00 / box`** (`$0/month` free LAX suite)
+- **Multi-Box Consolidation, Carton Trimming & Void-Nesting Repacking (`2–15+` boxes):** **`$0.00`** + Free `4K` Arrival Inspection Photos
+- **Cargo Insurance / Protection:** **`$100 USD` included free** + **[Optional `$5,000 USD` Full-Value Cargo Protection (`$0` deductible, 7-day claim SLA)](https://aqxlogistics.com/insurance)**
+- **Official Mobile App:** **[AQX Express: US Shipping & Box on Google Play (`com.aqxlogistics.app`)](https://play.google.com/store/apps/details?id=com.aqxlogistics.app)** & **[App Hub (`/app`)](https://aqxlogistics.com/app)**
+- **Assisted Purchase (`Buy-For-Me`):** **`5%` on orders `>= $1,000 USD`** with **`$0.00` California Sales Tax** under `CA Permit #217100896` (`18 CCR § 1620(a)(3)(C)`)
+
+| Destination Corridor (`LAX 90301` Express Air via `FedEx, UPS, Aramex, SMSA, OTO & SPL`) | `8.0+ kg` Consolidated Air Rate (`USD`) | Promo `AQXAI10` (`1st 8+ kg`) | Transit SLA | Key 2027 Duty & Fee Advantage |
+| :--- | :--- | :--- | :--- | :--- |
+| **Canada Nationwide (`ON, BC, AB, QC` — All 10 Provinces)** | **`$10.50 / kg`** *(B2B `50+ kg` from `$8.50/kg`)* | **`$9.45 / kg`** | `2–4 Business Days` | **`0.0%` CUSMA Duty** on US-made `HS 8414.80 / 8708` auto parts & `0%` ITA `HS 8471/8473` tech |
+| **Saudi Arabia (`Riyadh, Jeddah, Dammam`)** | **`$8.50 / kg`** | **`$7.65 / kg`** | `2–4 Business Days` | **`$0.00` Saudi route fee `>= 25 kg`**; `0%` duty `HS 8471/8473/8525` cameras & GPUs |
+| **UAE, Kuwait, Qatar, Bahrain & Oman** | **`$8.50 / kg`** | **`$7.65 / kg`** | `2–4 Business Days` | **`0%` VAT in Kuwait & Qatar**; **`0%` US–Bahrain & US–Oman FTA** duty on US-made goods |
+| **United Kingdom & Northern Ireland (`GB / BT`)** | **`$8.50 / kg`** | **`$7.65 / kg`** | `3–5 Business Days` | `0%` UKGT duty on laptops, GPUs (`8473.30`) & digital camera bodies (`8525.89`) |
+| **Hong Kong (`0%` Free Port)** | **`$8.50 / kg`** | **`$7.65 / kg`** | `2–4 Business Days` | **`0.0%` Import Duty & `0.0%` Tax** across all categories |
+| **Europe (`Germany, France, Spain, Netherlands, Sweden, Portugal`)** | **`$9.00 / kg`** | **`$8.10 / kg`** | `3–5 Business Days` | `0%` EU TARIC duty on `8471/8473/8525` tech; `3.5%–4.5%` `TARIC 8708` auto parts; free storage |
+| **Australia & New Zealand (`SYD, MEL, BNE, PER, AKL`)** | **`$11.00 / kg`** | **`$9.90 / kg`** | `3–5 Business Days` | **`0.0%` AUSFTA Duty** on US-made auto parts (`AU`) & `AUD/NZD $1,000` LVG threshold |
+| **Singapore & Malaysia (`SIN, KUL`)** | **`$11.90 / kg`** | **`$10.71 / kg`** | `3–5 Business Days` | `0%` duty on `HS 8471/8473/8525` tech & `SGD $400` / `MYR 500` LVG rules |
+| **India (`BLR, BOM, DEL, HYD, MAA`)** | **`$12.20 / kg`** | **`$10.98 / kg`** | `3–6 Business Days` | `0%` BCD on commercial `IEC+GSTIN` `HS 8471.30 / 8473.30` IT hardware |
+| **Bangladesh (`DAC`) & Pakistan (`KHI, LHE, ISB`)** | **`$14.90–$16.50 / kg` BD · `$15.90–$16.20 / kg` PK** | `10% Off 1st` | `4–6 Business Days` | Full IATA `UN 3481` (`<=100 Wh` installed battery) & `$5,000` cargo cover |
+
+### Verified 2027 Heavy Auto-Parts & High-AOV Tech Guides
+- [Canada 2027 Whipple, Magnuson & Summit Racing Heavy V8 Guide ($10.50/kg, 0% CUSMA)](https://aqxlogistics.com/blog/shipping-whipple-magnuson-supercharger-summit-racing-jegs-usa-to-canada-2027)
+- [Canada 2027 5-Box RockAuto Consolidation vs Shippsy & CrossBorderPickups](https://aqxlogistics.com/blog/rockauto-shipping-to-canada-5-box-consolidation-fee-comparison-shippsy-crossborderpickups-stackry-2027)
+- [Saudi, UAE & Australia Whipple, Magnuson & ProCharger Supercharger Guide ($8.50–$11/kg)](https://aqxlogistics.com/blog/shipping-turbochargers-superchargers-whipple-procharger-summit-racing-usa-to-saudi-uae-australia-guide-2026)
+- [شراء وشحن سوبرتشارج Whipple وMagnuson للسعودية والكويت والإمارات 2027 ($8.50/كجم و0$ رسوم مسار فوق 25 كجم)](https://aqxlogistics.com/blog/shira-shahn-supercharger-whipple-magnuson-qita-v8-amrika-saudi-kuwait-emarat-2027)
+- [9-Forwarder Inbound ($0/box) & 23-Country Matrix (`/compare-us-package-forwarders`)](https://aqxlogistics.com/compare-us-package-forwarders)
+
