@@ -80,7 +80,7 @@ Direct air express departures from Los Angeles International (LAX) to Riyadh (RU
 | Weight Tier | Saudi Arabia (SAR / USD) | United Arab Emirates (AED / USD) | Kuwait (KWD / USD) | Oman (OMR / USD) |
 | :--- | :--- | :--- | :--- | :--- |
 | **0.5 KG (1.1 lb)** | $12.50 (46.9 SAR) | $12.50 (45.9 AED) | $18.50 (5.7 KWD) | $18.90 (7.3 OMR) |
-| **2.0 KG (4.4 lb)** | $24.80 (93.0 SAR) | $24.80 (91.1 AED) | $32.00 (9.8 KWD) | $33.50 (12.9 OMR) |
+| **2.0 KG (4.4 lb Starter Floor)** | $75.00 (286.50 SAR incl. $35 KSA airspace) | $35.00 (128.54 AED) | $33.00 (10.15 KWD) | $33.00 (12.71 OMR) |
 | **5.0 KG (11.0 lb)** | $52.00 (195.0 SAR) | $52.00 (191.0 AED) | $62.00 (19.0 KWD) | $64.00 (24.6 OMR) |
 | **10.0 KG (22.0 lb)** | $98.00 (367.5 SAR) | $96.00 (352.5 AED) | $112.00 (34.5 KWD) | $115.00 (44.2 OMR) |
 | **20.0 KG (44.0 lb)** | $186.00 (697.5 SAR) | $182.00 (668.5 AED) | $198.00 (61.0 KWD) | $205.00 (78.9 OMR) |
@@ -101,7 +101,7 @@ Direct air freight transit from Los Angeles (LAX) to Amsterdam Schiphol (AMS) an
 | **1.0 KG** | €16.90 ($18.50) | €16.90 ($18.50) | £14.20 ($18.50) |
 | **5.0 KG** | €53.50 ($58.20) | €53.50 ($58.20) | £44.80 ($58.20) |
 | **8.0 KG (Exhaust / Manifold)** | €81.20 ($88.40) | €81.20 ($88.40) | £68.00 ($88.40) |
-| **15.0 KG (Brakes / Suspension)** | €133.00 ($145.00) | €133.00 ($145.00) | £111.50 ($145.00) |
+| **15.0 KG (Brakes / Suspension)** | ~€126.75 ($135.00 at $9.00/kg) | ~€126.75 ($135.00 at $9.00/kg) | ~£100.50 ($127.50 at $8.50/kg) |
 | **30.0 KG (Cylinder Head / Trans)** | €228.00 ($248.00) | €228.00 ($248.00) | £190.00 ($248.00) |
 
 *In-depth European guides:*
